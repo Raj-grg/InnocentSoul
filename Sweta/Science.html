@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Science | InnocentSoul</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Raleway", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .w3-bar .w3-button {
+      padding: 16px;
+    }
+
+    .w3-top {
+      z-index: 10;
+    }
+
+    .content-wrapper {
+      width: 100%;
+      margin-top: 100px;
+      padding: 48px 5% 64px 5%;
+      background-color: #fff;
+    }
+iframe {
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+}
+
+    header.page-title {
+      text-align: center;
+      color: #b45f06;
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    h3.section-title {
+      color: #b45f06;
+      border-bottom: 3px solid #deb887;
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+      font-weight: 600;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+      color: #555;
+    }
+
+    ul li strong {
+      color: #a85f00;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      height: 400px;
+      margin: 40px auto 50px auto;
+      border-radius: 12px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+      filter: grayscale(15%);
+      transition: filter 0.3s ease;
+      cursor: pointer;
+    }
+
+    .img-placeholder:hover {
+      filter: grayscale(0);
+    }
+
+    @media (max-width: 700px) {
+      header.page-title {
+        font-size: 2.2rem;
+      }
+
+      .content-wrapper {
+        padding: 32px 16px;
+      }
+
+      h3.section-title {
+        font-size: 1.5rem;
+      }
+
+      .img-placeholder {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body class="w3-light-grey">
+
+  
+  
+  <!-- Navbar -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+      <a href="index.html" class="w3-bar-item w3-button w3-wide">InnocentSoul</a>
+      <div class="w3-right w3-hide-small">
+        <a href="index.html" class="w3-bar-item w3-button">Home</a>
+        <a href="Puppetry.html" class="w3-bar-item w3-button">Drama and Puppetry</a>
+        <a href="Movement.html" class="w3-bar-item w3-button">Movement and Music</a>
+        <a href="Language.html" class="w3-bar-item w3-button">Language and Literacy</a>
+        <a href="Science.html" class="w3-bar-item w3-button">Science</a>
+        <a href="Engineering.html" class="w3-bar-item w3-button">Engineering</a>
+        <a href="Mathematics.html" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+        <a href="Humanities.html" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+        <a href="Technology.html" class="w3-bar-item w3-button">Technology</a>
+        <a href="Art.html" class="w3-bar-item w3-button">Art</a>
+        <a href="Reference.html" class="w3-bar-item w3-button">Reference</a>
+      </div>
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">Home</a>
+    <a href="Puppetry.html" onclick="w3_close()" class="w3-bar-item w3-button">Drama and Puppetry</a>
+    <a href="Movement.html" onclick="w3_close()" class="w3-bar-item w3-button">Movement and Music</a>
+    <a href="Language.html" onclick="w3_close()" class="w3-bar-item w3-button">Language and Literacy</a>
+    <a href="Science.html" onclick="w3_close()" class="w3-bar-item w3-button">Science</a>
+    <a href="Engineering.html" onclick="w3_close()" class="w3-bar-item w3-button">Engineering</a>
+    <a href="Mathematics.html" onclick="w3_close()" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+    <a href="Humanities.html" onclick="w3_close()" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+    <a href="Technology.html" onclick="w3_close()" class="w3-bar-item w3-button">Technology</a>
+    <a href="Art.html" onclick="w3_close()" class="w3-bar-item w3-button">Art</a>
+    <a href="Reference.html" onclick="w3_close()" class="w3-bar-item w3-button">Reference</a>
+  </nav>
+
+
+  <!-- Content -->
+  <div class="content-wrapper">
+    <header class="page-title" id="home">Science</header>
+
+    <section>
+      <h3 class="section-title">Introduction</h3>
+      <p>
+        Science in early childhood education sparks wonder, curiosity, and discovery in young learners. It nurtures creativity by encouraging children to ask questions, make predictions, observe carefully, and explore their environment with enthusiasm. Through hands-on, inquiry-based learning experiences, children can conduct open-ended investigations and solve problems using their imagination. When children explore topics like weather patterns, plant growth, animal behavior, and cause-and-effect relationships using all their senses, they develop strong creative thinking abilities. Early childhood educators play a crucial role in building scientific curiosity by creating engaging, exploratory environments where children can form hypotheses, conduct experiments, and construct new understanding through active participation.
+      </p>
+      <div class="img-placeholder" style="background-image: url('science1.jpg');" title="Science introduction"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Creativity Theories and Perspectives</h3>
+      <p>
+        Several important educational theories support creative approaches to science learning in early childhood settings. Vygotsky's sociocultural theory highlights the value of social interaction and guided discovery in learning, making science an ideal context for building knowledge together (Vygotsky, 1978). Piaget's constructivist approach promotes hands-on learning where children develop understanding through active exploration and experimentation.
+      </p>
+      <p>
+        The Reggio Emilia philosophy views children as natural scientists and encourages using multiple forms of expression to communicate scientific concepts through various materials and methods. Torrance's creative thinking theory emphasizes divergent thinking as essential to creativity - a skill that develops through science when children consider multiple solutions or explanations for natural phenomena (Torrance, 1995).
+      </p>
+      <div class="img-placeholder" style="background-image: url('science2.jpg');" title="Science theories"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Using Materials, Tools, and Technology</h3>
+      <p>
+        Teachers can provide sensory-rich materials including magnifying glasses, soil, leaves, water tables, magnets, light tables, and natural objects to support innovative science learning. Laboratory tools like pipettes, test tubes, and droppers offer excellent opportunities for experimentation. Digital resources such as microscopes, tablets with observation apps like Seek by iNaturalist, and videos showing life cycles or space exploration provide visual engagement. Nature walks, garden spaces, and discovery areas enable real-world investigation. Creatively combining storytelling, art, and model-making allows children to express scientific understanding in imaginative ways, connecting science with arts for comprehensive learning.
+      </p>
+      <div class="img-placeholder" style="background-image: url('science3.jpg');" title="Science materials"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Age-Specific Learning Activities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Water and sand exploration to discover textures, pouring, and floating concepts.</li>
+        <li><strong>2–3 years:</strong> Plant investigation through touching, smelling, and observing flower properties.</li>
+        <li><strong>3–5 years:</strong> Simple chemical reactions mixing vinegar and baking soda to observe bubbling.</li>
+        <li><strong>6–8 years:</strong> Weather experiments building rain gauges and tracking patterns for comparison.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Original Creative Learning Opportunities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Bubble discovery baskets with safe wands and sensory bottles for observation.</li>
+        <li><strong>2–3 years:</strong> Ice treasure hunts freezing small toys to explore melting and temperature.</li>
+        <li><strong>3–5 years:</strong> Musical plant gardens where children grow seedlings while playing different music genres.</li>
+        <li><strong>6–8 years:</strong> Shadow investigations using various light sources and objects to create patterns.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Reflection and Evaluation</h3>
+      <p>
+        Professional reflection reveals that creative teaching approaches including curiosity, imagination, and storytelling significantly enhance science education in early childhood settings. Viewing science as a gateway to wonder rather than just information creates engaging learning experiences. Co-investigating with children, following their questions, and encouraging diverse forms of expression including drawing and role-playing supports comprehensive development. Observations show children engage most effectively when they control their learning through choosing materials, making predictions, and sharing discoveries through creative expression. These experiences demonstrate the importance of open-ended investigation in building creative confidence and problem-solving abilities.
+      </p>
+    </section>
+  </div>
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/foSzjOnd0wg"
+    title="Hands-on Tech Learning" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</div>
+
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/nPevgGmQorQ"
+    title="Technology Reflection in Young Learners" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</div>
+
+  <!-- Footer -->
+  <footer class="w3-center w3-black w3-padding-64">
+    <a href="#home" class="w3-button w3-light-grey w3-hover-green">
+      <i class="fa fa-arrow-up w3-margin-right"></i>To the top
+    </a>
+    <pre>Contact
+📍 123 Imagination Lane, Creativity City, Dreamland 45678
+📞 +123-456-7890
+✉️ hello@innocentsoul.org
+Follow Us
+🌐 Facebook | Instagram | Twitter | YouTube
+Legal
+© 2025 InnocentSoul. All rights reserved.
+Privacy Policy | Terms & Conditions | Cookie Settings</pre>
+  </footer>
+
+  <script>
+    var mySidebar = document.getElementById("mySidebar");
+    function w3_open() {
+      mySidebar.style.display = mySidebar.style.display === 'block' ? 'none' : 'block';
+    }
+    function w3_close() {
+      mySidebar.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

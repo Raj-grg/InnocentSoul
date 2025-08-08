@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Mathematics and Numeracy | InnocentSoul</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Raleway", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .w3-bar .w3-button {
+      padding: 16px;
+    }
+
+    .w3-top {
+      z-index: 10;
+    }
+
+    .content-wrapper {
+      width: 100%;
+      margin-top: 100px;
+      padding: 48px 5% 64px 5%;
+      background-color: #fff;
+    }
+
+    header.page-title {
+      text-align: center;
+      color: #b45f06;
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    h3.section-title {
+      color: #b45f06;
+      border-bottom: 3px solid #deb887;
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+      font-weight: 600;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+      color: #555;
+    }
+
+    ul li strong {
+      color: #a85f00;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      height: 400px;
+      margin: 40px auto 50px auto;
+      border-radius: 12px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+      filter: grayscale(15%);
+      transition: filter 0.3s ease;
+      cursor: pointer;
+    }
+
+    .img-placeholder:hover {
+      filter: grayscale(0);
+    }
+
+    @media (max-width: 700px) {
+      header.page-title {
+        font-size: 2.2rem;
+      }
+
+      .content-wrapper {
+        padding: 32px 16px;
+      }
+
+      h3.section-title {
+        font-size: 1.5rem;
+      }
+
+      .img-placeholder {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body class="w3-light-grey">
+
+  
+  <!-- Navbar -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+      <a href="index.html" class="w3-bar-item w3-button w3-wide">InnocentSoul</a>
+      <div class="w3-right w3-hide-small">
+        <a href="index.html" class="w3-bar-item w3-button">Home</a>
+        <a href="Puppetry.html" class="w3-bar-item w3-button">Drama and Puppetry</a>
+        <a href="Movement.html" class="w3-bar-item w3-button">Movement and Music</a>
+        <a href="Language.html" class="w3-bar-item w3-button">Language and Literacy</a>
+        <a href="Science.html" class="w3-bar-item w3-button">Science</a>
+        <a href="Engineering.html" class="w3-bar-item w3-button">Engineering</a>
+        <a href="Mathematics.html" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+        <a href="Humanities.html" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+        <a href="Technology.html" class="w3-bar-item w3-button">Technology</a>
+        <a href="Art.html" class="w3-bar-item w3-button">Art</a>
+        <a href="Reference.html" class="w3-bar-item w3-button">Reference</a>
+      </div>
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">Home</a>
+    <a href="Puppetry.html" onclick="w3_close()" class="w3-bar-item w3-button">Drama and Puppetry</a>
+    <a href="Movement.html" onclick="w3_close()" class="w3-bar-item w3-button">Movement and Music</a>
+    <a href="Language.html" onclick="w3_close()" class="w3-bar-item w3-button">Language and Literacy</a>
+    <a href="Science.html" onclick="w3_close()" class="w3-bar-item w3-button">Science</a>
+    <a href="Engineering.html" onclick="w3_close()" class="w3-bar-item w3-button">Engineering</a>
+    <a href="Mathematics.html" onclick="w3_close()" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+    <a href="Humanities.html" onclick="w3_close()" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+    <a href="Technology.html" onclick="w3_close()" class="w3-bar-item w3-button">Technology</a>
+    <a href="Art.html" onclick="w3_close()" class="w3-bar-item w3-button">Art</a>
+    <a href="Reference.html" onclick="w3_close()" class="w3-bar-item w3-button">Reference</a>
+  </nav>
+
+  <!-- Content -->
+  <div class="content-wrapper">
+    <header class="page-title" id="home">Mathematics and Numeracy</header>
+
+    <section>
+      <h3 class="section-title">Introduction</h3>
+      <p>
+        Learning in mathematics during early childhood goes beyond counting to explore sequences, analytical thinking, directional sense, and reasoned decision-making. This subject area encourages original thought by giving children the chance to investigate number-related ideas in active and purposeful ways. Children blend imaginative thought with structured reasoning while engaging in flexible tasks such as arranging patterns, forming shapes, and exploring size and length. Mathematical inventiveness flourishes when learners are motivated to examine, challenge, and find new ways to address questions. By weaving math into stories, physical activity, natural surroundings, and imaginative scenarios, educators help children develop self-belief, inquisitiveness, and a lasting interest in numbers.
+      </p>
+      <div class="img-placeholder" style="background-image: url('math1.jpg');" title="Mathematics and Numeracy"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Creativity Theories and Perspectives</h3>
+      <p>
+        Jean Piaget emphasized that children actively construct knowledge through hands-on exploration and problem-solving, which supports integrating creativity into mathematical experiences (Piaget, 1952). Loris Malaguzzi, founder of the Reggio Emilia approach, believed in children's "hundred languages" - the various ways children communicate learning through drawing, building, and movement, all applicable to exploring mathematical concepts creatively (Edwards, Gandini, & Forman, 2012). The Early Years Learning Framework promotes creative numeracy by encouraging educators to scaffold children's discovery of size, time, shape, quantity, and relationships in everyday situations (DEEWR, 2009), recognizing children as capable and curious mathematicians.
+      </p>
+      <div class="img-placeholder" style="background-image: url('math2.jpg');" title="Mathematics creativity theories"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Using Materials, Tools, and Technology</h3>
+      <p>
+        Teachers can support numerical creativity through versatile, everyday objects like fasteners, stackable pieces, items from nature like twigs and pebbles, sculpting compounds, and measurement utensils. Logic-based puzzles, matching games, and shape-sorters encourage recognition of forms and balance. Digital platforms including counting tools, number-focused apps like Montessori Numbers, and programmable play gadgets like Bee-Bots assist children in exploring abstract mathematical ideas. Writable surfaces, chart sheets, spinners, timers, and measuring sticks enhance child-led exploration. Bringing in real-life situations such as preparing food, farming activities, and crafting introduces purpose to math learning, and when children contribute to tasks involving size and quantity, both imaginative and numerical understanding flourish.
+      </p>
+      <div class="img-placeholder" style="background-image: url('math3.jpg');" title="Math materials and technology"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Age-Specific Learning Activities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Sensory basket grouping where children organise objects by weight, feel, or shade.</li>
+        <li><strong>2–3 years:</strong> Movement and number games that connect physical action with early counting skills.</li>
+        <li><strong>3–5 years:</strong> Nature-based arrangements using materials like seeds, petals, or sketches to show repeating ideas.</li>
+        <li><strong>6–8 years:</strong> Play shop setups where children act out trading using imitation currency.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Original Creative Learning Opportunities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Size comparison baskets containing large and small soft toys for sensory exploration.</li>
+        <li><strong>2–3 years:</strong> Snack sorting café where children categorize food by shape or color while practicing counting.</li>
+        <li><strong>3–5 years:</strong> Shape city building using blocks and recycled materials to construct geometric structures.</li>
+        <li><strong>6–8 years:</strong> Number story creation where children write and illustrate mathematical adventures.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Reflection and Evaluation</h3>
+      <p>
+        Professional reflection reveals that flexible, creative, and visual-spatial approaches significantly impact mathematics teaching in early childhood settings. Mathematics extends beyond numbers to encompass patterns, relationships, and narratives, inspiring teaching approaches that are visually, physically, and joyfully engaging. Observations show children engage more effectively when mathematical concepts integrate into play experiences. Simple activities like sorting snacks become enjoyable café experiences, while building geometric cities transforms into imaginative exploration. These experiences demonstrate that creativity and numeracy connect naturally, thriving when children have freedom to explore, construct, and express themselves through multiple modalities and real-world applications.
+      </p>
+    </section>
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400" 
+    src="https://www.youtube.com/embed/rSragVVo0_A"
+    title="Children's Tech Innovation" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen></iframe>
+</div>
+
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400" 
+    src="https://www.youtube.com/embed/vF5FrNhZcDs"
+    title="Creative Technology Use" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen></iframe>
+</div>
+
+  <!-- Footer -->
+  <footer class="w3-center w3-black w3-padding-64">
+    <a href="#home" class="w3-button w3-light-grey w3-hover-green">
+      <i class="fa fa-arrow-up w3-margin-right"></i>To the top
+    </a>
+    <pre>Contact
+📍 123 Imagination Lane, Creativity City, Dreamland 45678
+📞 +123-456-7890
+✉️ hello@innocentsoul.org
+Follow Us
+🌐 Facebook | Instagram | Twitter | YouTube
+Legal
+© 2025 InnocentSoul. All rights reserved.
+Privacy Policy | Terms & Conditions | Cookie Settings</pre>
+  </footer>
+
+  <script>
+    var mySidebar = document.getElementById("mySidebar");
+    function w3_open() {
+      mySidebar.style.display = mySidebar.style.display === 'block' ? 'none' : 'block';
+    }
+    function w3_close() {
+      mySidebar.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

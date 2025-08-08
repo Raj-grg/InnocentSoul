@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Language and Literacy | InnocentSoul</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+  <style>
+    iframe {
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+}
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Raleway", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .w3-bar .w3-button {
+      padding: 16px;
+    }
+
+    .w3-top {
+      z-index: 10;
+    }
+
+    .content-wrapper {
+      width: 100%;
+      margin-top: 100px;
+      padding: 48px 5% 64px 5%;
+      background-color: #fff;
+    }
+
+    header.page-title {
+      text-align: center;
+      color: #b45f06;
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    h3.section-title {
+      color: #b45f06;
+      border-bottom: 3px solid #deb887;
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+      font-weight: 600;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+      color: #555;
+    }
+
+    ul li strong {
+      color: #a85f00;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      height: 400px;
+      margin: 40px auto 50px auto;
+      border-radius: 12px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+      filter: grayscale(15%);
+      transition: filter 0.3s ease;
+      cursor: pointer;
+    }
+
+    .img-placeholder:hover {
+      filter: grayscale(0);
+    }
+
+    @media (max-width: 700px) {
+      header.page-title {
+        font-size: 2.2rem;
+      }
+
+      .content-wrapper {
+        padding: 32px 16px;
+      }
+
+      h3.section-title {
+        font-size: 1.5rem;
+      }
+
+      .img-placeholder {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body class="w3-light-grey">
+
+  
+  
+  <!-- Navbar -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+      <a href="index.html" class="w3-bar-item w3-button w3-wide">InnocentSoul</a>
+      <div class="w3-right w3-hide-small">
+        <a href="index.html" class="w3-bar-item w3-button">Home</a>
+        <a href="Puppetry.html" class="w3-bar-item w3-button">Drama and Puppetry</a>
+        <a href="Movement.html" class="w3-bar-item w3-button">Movement and Music</a>
+        <a href="Language.html" class="w3-bar-item w3-button">Language and Literacy</a>
+        <a href="Science.html" class="w3-bar-item w3-button">Science</a>
+        <a href="Engineering.html" class="w3-bar-item w3-button">Engineering</a>
+        <a href="Mathematics.html" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+        <a href="Humanities.html" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+        <a href="Technology.html" class="w3-bar-item w3-button">Technology</a>
+        <a href="Art.html" class="w3-bar-item w3-button">Art</a>
+        <a href="Reference.html" class="w3-bar-item w3-button">Reference</a>
+      </div>
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">Home</a>
+    <a href="Puppetry.html" onclick="w3_close()" class="w3-bar-item w3-button">Drama and Puppetry</a>
+    <a href="Movement.html" onclick="w3_close()" class="w3-bar-item w3-button">Movement and Music</a>
+    <a href="Language.html" onclick="w3_close()" class="w3-bar-item w3-button">Language and Literacy</a>
+    <a href="Science.html" onclick="w3_close()" class="w3-bar-item w3-button">Science</a>
+    <a href="Engineering.html" onclick="w3_close()" class="w3-bar-item w3-button">Engineering</a>
+    <a href="Mathematics.html" onclick="w3_close()" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+    <a href="Humanities.html" onclick="w3_close()" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+    <a href="Technology.html" onclick="w3_close()" class="w3-bar-item w3-button">Technology</a>
+    <a href="Art.html" onclick="w3_close()" class="w3-bar-item w3-button">Art</a>
+    <a href="Reference.html" onclick="w3_close()" class="w3-bar-item w3-button">Reference</a>
+  </nav>
+
+
+  <!-- Content -->
+  <div class="content-wrapper">
+    <header class="page-title" id="home">Language and Literacy</header>
+
+    <section>
+      <h3 class="section-title">Introduction</h3>
+      <p>
+        Language and literacy form the foundation of how children communicate, express themselves, and build their identity. In early childhood education, this area includes verbal interaction, auditory engagement, narrative creation, imaginative role-play, visual expression, early writing attempts, and representational activities. 
+        When educators nurture original thinking through communicative exploration, they empower children to explore sound patterns, invent narratives, and convey personal ideas with purpose. Literacy-rich environments with books, signs, puppets, and storytelling spaces spark imagination, support emotional growth, and develop problem-solving skills while building lifelong communication abilities.
+      </p>
+      <div class="img-placeholder" style="background-image: url('language1.jpg');" title="Language and literacy intro"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Creativity Theories and Perspectives</h3>
+      <p>
+        Important educational theories support creative approaches to language and literacy development. Vygotsky's research shows that language develops through social interactions within children's learning environments. His Zone of Proximal Development concept helps teachers support literacy growth through creative storytelling and meaningful conversations (Vygotsky, 1978).
+      </p>
+      <p>
+        Margaret Meek emphasized that children read to learn, creating understanding through engaging with stories. The Early Years Learning Framework supports literacy by recognizing different communication methods including dramatic play, drawing, and early writing (DEEWR, 2009). These perspectives view literacy as an active, creative process developing through exploration and interaction.
+      </p>
+      <div class="img-placeholder" style="background-image: url('language2.jpg');" title="Theories and literacy"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Using Materials, Tools, and Technology</h3>
+      <p>
+        Educators can incorporate a wide range of resources to inspire meaningful literacy experiences. Classic items include picture props, hand-held characters, textured display boards, letter manipulatives, sound-making devices, imaginative costumes, and creative materials.
+      </p>
+      <p>
+        Young learners can work with sheets, colouring instruments, and adhesive decorations to design their own narratives and visual sequences. Technological options like animated reading platforms, digital tale-making programs such as Book Creator, and audio capturing devices enrich expressive opportunities.
+      </p>
+      <div class="img-placeholder" style="background-image: url('language3.jpg');" title="Literacy materials"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Age-Specific Learning Activities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Rhythm-based sessions with repetitive melodies and hand motions.</li>
+        <li><strong>2–3 years:</strong> Object-based retelling using items from well-loved tales.</li>
+        <li><strong>3–5 years:</strong> Imaginative theatre where children invent and act out their own narratives.</li>
+        <li><strong>6–8 years:</strong> Multimedia storytelling using programs to craft illustrated stories with recorded voiceovers.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Original Creative Learning Opportunities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Exploring textured books while listening to gentle reading voices.</li>
+        <li><strong>2–3 years:</strong> Creating letter gardens by matching letters to picture objects.</li>
+        <li><strong>3–5 years:</strong> Making personalized books about family experiences and adventures.</li>
+        <li><strong>6–8 years:</strong> Recording podcast-style stories with sound effects and character voices.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Reflection and Evaluation</h3>
+      <p>
+        Professional reflection on language and literacy teaching shows that enthusiasm for words, rhythm, and expression creates powerful learning experiences. Using theatrical voices, playful rhymes, and visual drawings brings stories to life for children.
+      </p>
+      <p>
+        Creative teaching approaches including imagination, playfulness, and empathy help educators connect with children's interests and guide literacy development with purpose and joy. Observing children's responses reveals that even very young children respond positively to creative literacy activities, demonstrating that creativity drives engagement and early literacy develops most effectively in meaningful, play-based contexts.
+      </p>
+    </section>
+  </div>
+  <div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/8I8WxJqoGrs"
+    title="Tech Play by Age" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</div>
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/YpMRfE5TJ7A"
+    title="Intro to Tech Learning" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</div>
+
+
+  <!-- Footer -->
+  <footer class="w3-center w3-black w3-padding-64">
+    <a href="#home" class="w3-button w3-light-grey w3-hover-green">
+      <i class="fa fa-arrow-up w3-margin-right"></i>To the top
+    </a>
+    <pre>Contact
+📍 123 Imagination Lane, Creativity City, Dreamland 45678
+📞 +123-456-7890
+✉️ hello@innocentsoul.org
+Follow Us
+🌐 Facebook | Instagram | Twitter | YouTube
+Legal
+© 2025 InnocentSoul. All rights reserved.
+Privacy Policy | Terms & Conditions | Cookie Settings</pre>
+  </footer>
+
+  <script>
+    var mySidebar = document.getElementById("mySidebar");
+    function w3_open() {
+      mySidebar.style.display = mySidebar.style.display === 'block' ? 'none' : 'block';
+    }
+    function w3_close() {
+      mySidebar.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Humanities and Social Sciences | InnocentSoul</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Raleway", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .w3-bar .w3-button {
+      padding: 16px;
+    }
+
+    .w3-top {
+      z-index: 10;
+    }
+
+    .content-wrapper {
+      width: 100%;
+      margin-top: 100px;
+      padding: 48px 5% 64px 5%;
+      background-color: #fff;
+    }
+
+    header.page-title {
+      text-align: center;
+      color: #b45f06;
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    h3.section-title {
+      color: #b45f06;
+      border-bottom: 3px solid #deb887;
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+      font-weight: 600;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+      color: #555;
+    }
+
+    ul li strong {
+      color: #a85f00;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      height: 400px;
+      margin: 40px auto 50px auto;
+      border-radius: 12px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+      filter: grayscale(15%);
+      transition: filter 0.3s ease;
+      cursor: pointer;
+    }
+
+    .img-placeholder:hover {
+      filter: grayscale(0);
+    }
+
+    @media (max-width: 700px) {
+      header.page-title {
+        font-size: 2.2rem;
+      }
+
+      .content-wrapper {
+        padding: 32px 16px;
+      }
+
+      h3.section-title {
+        font-size: 1.5rem;
+      }
+
+      .img-placeholder {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body class="w3-light-grey">
+
+ 
+  <!-- Navbar -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+      <a href="index.html" class="w3-bar-item w3-button w3-wide">InnocentSoul</a>
+      <div class="w3-right w3-hide-small">
+        <a href="index.html" class="w3-bar-item w3-button">Home</a>
+        <a href="Puppetry.html" class="w3-bar-item w3-button">Drama and Puppetry</a>
+        <a href="Movement.html" class="w3-bar-item w3-button">Movement and Music</a>
+        <a href="Language.html" class="w3-bar-item w3-button">Language and Literacy</a>
+        <a href="Science.html" class="w3-bar-item w3-button">Science</a>
+        <a href="Engineering.html" class="w3-bar-item w3-button">Engineering</a>
+        <a href="Mathematics.html" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+        <a href="Humanities.html" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+        <a href="Technology.html" class="w3-bar-item w3-button">Technology</a>
+        <a href="Art.html" class="w3-bar-item w3-button">Art</a>
+        <a href="Reference.html" class="w3-bar-item w3-button">Reference</a>
+      </div>
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">Home</a>
+    <a href="Puppetry.html" onclick="w3_close()" class="w3-bar-item w3-button">Drama and Puppetry</a>
+    <a href="Movement.html" onclick="w3_close()" class="w3-bar-item w3-button">Movement and Music</a>
+    <a href="Language.html" onclick="w3_close()" class="w3-bar-item w3-button">Language and Literacy</a>
+    <a href="Science.html" onclick="w3_close()" class="w3-bar-item w3-button">Science</a>
+    <a href="Engineering.html" onclick="w3_close()" class="w3-bar-item w3-button">Engineering</a>
+    <a href="Mathematics.html" onclick="w3_close()" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+    <a href="Humanities.html" onclick="w3_close()" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+    <a href="Technology.html" onclick="w3_close()" class="w3-bar-item w3-button">Technology</a>
+    <a href="Art.html" onclick="w3_close()" class="w3-bar-item w3-button">Art</a>
+    <a href="Reference.html" onclick="w3_close()" class="w3-bar-item w3-button">Reference</a>
+  </nav>
+
+  <!-- Content -->
+  <div class="content-wrapper">
+    <header class="page-title" id="home">Humanities and Social Sciences</header>
+
+    <section>
+      <h3 class="section-title">Introduction</h3>
+      <p>
+        Humanities and Social Sciences in early childhood education explores how people live, work, communicate, and interact across different times, places, and cultures. This curriculum area encourages creativity by motivating children to ask questions about their world, understand diverse perspectives, and imagine solutions to real-world challenges. Through storytelling, dramatic play, map-making, and role-playing activities, children develop empathy, social understanding, and cultural awareness. Creative approaches in humanities and social sciences help children express their ideas about identity, belonging, community, and fairness - essential skills for becoming thoughtful, compassionate citizens and creative contributors to our global society.
+      </p>
+      <div class="img-placeholder" style="background-image: url('humanities1.jpg');" title="Humanities and Social Sciences"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Creativity Theories and Perspectives</h3>
+      <p>
+        Vygotsky's sociocultural theory highlights the importance of culture, language, and social interaction in learning processes. In humanities and social sciences contexts, these elements are essential for children's understanding of diversity and social justice concepts (Vygotsky, 1978). Gardner's Multiple Intelligences theory supports using storytelling, music, and visual arts as valid approaches to understanding social and cultural knowledge (Gardner, 1983). The Reggio Emilia philosophy encourages creativity by enabling children to explore social themes through drawing, discussion, and collaborative investigation. These theoretical frameworks view children as active participants in making sense of their world and communities.
+      </p>
+      <div class="img-placeholder" style="background-image: url('humanities2.jpg');" title="Humanities Creativity Theories"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Using Materials, Tools, and Technology</h3>
+      <p>
+        Early childhood educators can promote creative learning in humanities and social sciences using diverse resources including storybooks, maps, puppets, multicultural dress-up clothes, and photographs from around the world. Dramatic play areas like post offices, cafés, or cultural markets allow children to role-play community life experiences. Digital technologies including virtual museum tours, story-mapping applications, and multilingual picture books bring diverse cultural experiences into learning environments. Art supplies, recycled materials, and building blocks enable children to creatively express and physically explore concepts related to homes, families, traditions, and community services.
+      </p>
+      <div class="img-placeholder" style="background-image: url('humanities3.jpg');" title="Humanities Materials and Technology"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Age-Specific Learning Activities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Family photo exploration where children examine pictures of their own and other families.</li>
+        <li><strong>2–3 years:</strong> Neighborhood walks where children explore surroundings and create simple collage maps.</li>
+        <li><strong>3–5 years:</strong> World dress-up experiences learning about traditional clothing through stories and music.</li>
+        <li><strong>6–8 years:</strong> Community helper interviews where children meet local workers and create presentations.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Original Creative Learning Opportunities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Cultural song circles using simple songs from different cultures with hand gestures and instruments.</li>
+        <li><strong>2–3 years:</strong> "Who lives here?" sensory boxes containing small figures and homes from diverse cultures for storytelling.</li>
+        <li><strong>3–5 years:</strong> Community building where children construct towns using blocks and recycled materials.</li>
+        <li><strong>6–8 years:</strong> Time capsule creation where children collect items representing their current community and culture.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Reflection and Evaluation</h3>
+      <p>
+        Professional reflection reveals that empathy, creativity, and storytelling abilities align well with humanities and social sciences education. Supporting children to see themselves as part of a broader world while using literature, photographs, and family contributions honors diverse experiences and builds belonging. Observations show children respond with curiosity and caring when engaging with cultural activities. Even very young children show interest in identifying their families in songs or images, while older children enthusiastically create fictional communities reflecting their lives and aspirations. These experiences demonstrate how humanities and social sciences can be deeply personal while remaining broadly inclusive, encouraging children to ask questions, appreciate diversity, and develop into thoughtful, socially conscious citizens.
+      </p>
+    </section>
+  </div>
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/wnxbTxzKB7E"
+    title="Short 1"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/YFl2KPg5dDA"
+    title="Short 2"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+  <!-- Footer -->
+  <footer class="w3-center w3-black w3-padding-64">
+    <a href="#home" class="w3-button w3-light-grey w3-hover-green">
+      <i class="fa fa-arrow-up w3-margin-right"></i>To the top
+    </a>
+    <pre>Contact
+📍 123 Imagination Lane, Creativity City, Dreamland 45678
+📞 +123-456-7890
+✉️ hello@innocentsoul.org
+Follow Us
+🌐 Facebook | Instagram | Twitter | YouTube
+Legal
+© 2025 InnocentSoul. All rights reserved.
+Privacy Policy | Terms & Conditions | Cookie Settings</pre>
+  </footer>
+
+  <script>
+    var mySidebar = document.getElementById("mySidebar");
+    function w3_open() {
+      mySidebar.style.display = mySidebar.style.display === 'block' ? 'none' : 'block';
+    }
+    function w3_close() {
+      mySidebar.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

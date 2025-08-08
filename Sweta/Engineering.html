@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Engineering | InnocentSoul</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Raleway", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .w3-bar .w3-button {
+      padding: 16px;
+    }
+
+    .w3-top {
+      z-index: 10;
+    }
+
+    .content-wrapper {
+      width: 100%;
+      margin-top: 100px;
+      padding: 48px 5% 64px 5%;
+      background-color: #fff;
+    }
+
+    header.page-title {
+      text-align: center;
+      color: #b45f06;
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+    iframe {
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+}
+
+
+    h3.section-title {
+      color: #b45f06;
+      border-bottom: 3px solid #deb887;
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+      font-weight: 600;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+      color: #555;
+    }
+
+    ul li strong {
+      color: #a85f00;
+    }
+
+    .img-placeholder {
+      width: 100%;
+      height: 400px;
+      margin: 40px auto 50px auto;
+      border-radius: 12px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      box-shadow: 0 8px 24px rgba(180, 95, 6, 0.2);
+      filter: grayscale(15%);
+      transition: filter 0.3s ease;
+      cursor: pointer;
+    }
+
+    .img-placeholder:hover {
+      filter: grayscale(0);
+    }
+
+    @media (max-width: 700px) {
+      header.page-title {
+        font-size: 2.2rem;
+      }
+
+      .content-wrapper {
+        padding: 32px 16px;
+      }
+
+      h3.section-title {
+        font-size: 1.5rem;
+      }
+
+      .img-placeholder {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body class="w3-light-grey">
+
+  <!-- Navbar -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+      <a href="index.html" class="w3-bar-item w3-button w3-wide">InnocentSoul</a>
+      <div class="w3-right w3-hide-small">
+        <a href="index.html" class="w3-bar-item w3-button">Home</a>
+        <a href="Puppetry.html" class="w3-bar-item w3-button">Drama and Puppetry</a>
+        <a href="Movement.html" class="w3-bar-item w3-button">Movement and Music</a>
+        <a href="Language.html" class="w3-bar-item w3-button">Language and Literacy</a>
+        <a href="Science.html" class="w3-bar-item w3-button">Science</a>
+        <a href="Engineering.html" class="w3-bar-item w3-button">Engineering</a>
+        <a href="Mathematics.html" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+        <a href="Humanities.html" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+        <a href="Technology.html" class="w3-bar-item w3-button">Technology</a>
+        <a href="Art.html" class="w3-bar-item w3-button">Art</a>
+        <a href="Reference.html" class="w3-bar-item w3-button">Reference</a>
+      </div>
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">Home</a>
+    <a href="Puppetry.html" onclick="w3_close()" class="w3-bar-item w3-button">Drama and Puppetry</a>
+    <a href="Movement.html" onclick="w3_close()" class="w3-bar-item w3-button">Movement and Music</a>
+    <a href="Language.html" onclick="w3_close()" class="w3-bar-item w3-button">Language and Literacy</a>
+    <a href="Science.html" onclick="w3_close()" class="w3-bar-item w3-button">Science</a>
+    <a href="Engineering.html" onclick="w3_close()" class="w3-bar-item w3-button">Engineering</a>
+    <a href="Mathematics.html" onclick="w3_close()" class="w3-bar-item w3-button">Mathematics and Numeracy</a>
+    <a href="Humanities.html" onclick="w3_close()" class="w3-bar-item w3-button">Humanities and Social Sciences</a>
+    <a href="Technology.html" onclick="w3_close()" class="w3-bar-item w3-button">Technology</a>
+    <a href="Art.html" onclick="w3_close()" class="w3-bar-item w3-button">Art</a>
+    <a href="Reference.html" onclick="w3_close()" class="w3-bar-item w3-button">Reference</a>
+  </nav>
+
+
+  <!-- Content -->
+  <div class="content-wrapper">
+    <header class="page-title" id="home">Engineering</header>
+
+    <section>
+      <h3 class="section-title">Introduction</h3>
+      <p>
+        Engineering in early childhood education promotes problem-solving, critical thinking, and creative innovation. While often associated with technical careers, early engineering simply means designing, building, testing, and improving creations. This approach uses children's natural curiosity about how things work and allows creative expression through hands-on construction. When children build bridges with blocks, create cardboard tunnels, or experiment with simple machines, they engage in engineering design processes. This curriculum area develops future innovators by encouraging open-ended exploration and building resilience through trial-and-error learning, both fundamental to creative thinking.
+      </p>
+      <div class="img-placeholder" style="background-image: url('engineering1.jpg');" title="Engineering introduction"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Creativity Theories and Perspectives</h3>
+      <p>
+        Educational viewpoints highlight the importance of inventive thinking in early learning environments. According to Vygotsky’s ideas, shared tasks promote growth as children collaborate and solve challenges together (Vygotsky, 1978). The concept of hands-on discovery also aligns with Seymour Papert’s view that knowledge deepens when learners construct objects, helping them grasp complex ideas through tangible exploration. The Early Years Learning Framework values curiosity and active exploration as essential to developing creativity (DEEWR, 2009). Through engineering experiences, children become active thinkers and creators—testing theories, developing ideas, and interacting meaningfully with the world around them.
+      </p>
+      <div class="img-placeholder" style="background-image: url('engineering2.jpg');" title="Engineering theories"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Using Materials, Tools, and Technology</h3>
+      <p>
+        Foundational engineering play can involve stackable units, interlocking pieces, magnetic shapes, reusable materials, plastic tubing, yarn, adhesive strips, and a variety of natural elements. Basic mechanical devices like pulleys, ramps, rotating parts, and balance tools introduce scientific principles and logical thinking. Digital platforms such as Toca Builders support creative experimentation through design play. Tools should invite open-ended use and be safe and easy for children to manipulate independently. Engaging with everyday design problems—such as constructing sturdy bridges or designing model homes—encourages inventive approaches while strengthening early technical skills.
+      </p>
+      <div class="img-placeholder" style="background-image: url('engineering3.jpg');" title="Engineering materials"></div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Age-Specific Learning Activities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Tower building and knocking with soft blocks to explore balance and gravity.</li>
+        <li><strong>2–3 years:</strong> Ramp racing where children build cardboard slopes for toy vehicles.</li>
+        <li><strong>3–5 years:</strong> Bridge building challenges using sticks, string, and cardboard for toy animals.</li>
+        <li><strong>6–8 years:</strong> Marble run mazes using recycled materials to create complex pathways.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Original Creative Learning Opportunities</h3>
+      <ul>
+        <li><strong>0–2 years:</strong> Tumble tower time using soft foam blocks to experiment with size and balance.</li>
+        <li><strong>2–3 years:</strong> Ramp racers designing slopes and comparing how different cars move down them.</li>
+        <li><strong>3–5 years:</strong> Bug home building using natural materials to create tiny shelters for imaginary insects.</li>
+        <li><strong>6–8 years:</strong> Catapult creation using everyday materials to launch soft objects safely.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Reflection and Evaluation</h3>
+      <p>
+        Professional reflection reveals that engineering naturally appeals to educators who enjoy creative problem-solving and open-ended experimentation. Visual and flexible thinking skills help scaffold children's ideas and support their innovations, even when structures appear unstable. Observing children's excitement and persistence as they test and modify their creations demonstrates the power of hands-on learning. When children receive time, space, and encouragement to explore, they naturally combine creativity with engineering principles. Future practice can expand by incorporating nature-based challenges and sustainability concepts, modeling curiosity, experimentation, and viewing challenges as essential parts of the innovation process for developing young engineers.
+      </p>
+    </section>
+  </div>
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/DD8AEWOfSjg"
+    title="Creative Tech Insights" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</div>
+<div style="margin: 30px 0; text-align: center;">
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/r1XJfL1eA8k"
+    title="Age‑Specific Tech Activities" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</div>
+
+  <!-- Footer -->
+  <footer class="w3-center w3-black w3-padding-64">
+    <a href="#home" class="w3-button w3-light-grey w3-hover-green">
+      <i class="fa fa-arrow-up w3-margin-right"></i>To the top
+    </a>
+    <pre>Contact
+📍 123 Imagination Lane, Creativity City, Dreamland 45678
+📞 +123-456-7890
+✉️ hello@innocentsoul.org
+Follow Us
+🌐 Facebook | Instagram | Twitter | YouTube
+Legal
+© 2025 InnocentSoul. All rights reserved.
+Privacy Policy | Terms & Conditions | Cookie Settings</pre>
+  </footer>
+
+  <script>
+    var mySidebar = document.getElementById("mySidebar");
+    function w3_open() {
+      mySidebar.style.display = mySidebar.style.display === 'block' ? 'none' : 'block';
+    }
+    function w3_close() {
+      mySidebar.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
